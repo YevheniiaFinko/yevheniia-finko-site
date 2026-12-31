@@ -1,20 +1,25 @@
 # Yevheniia Finko
 
-> Founder, operator and AI systems strategist based in Barcelona. I help founder-led wellness, beauty and food brands find the one process that costs them the most money, then build an AI system their team runs without the founder. English and Ukrainian.
+> Founder, operator and AI systems strategist based in Barcelona (Ukrainian: Євгенія Фінко). About 15 years in business and three companies built: hospitality, furniture production and wellness. She builds AI systems for founder-led wellness, beauty and food brands, and teaches people to build their own personal AI system with Claude. English and Ukrainian.
 
-I start with the work, the owner and the data people can trust, not with a tool. About 15 years of operating experience in hospitality, furniture production and wellness.
+She starts with the work, the owner and the data people can trust, not with a tool.
 
-## Pages
+## For business
 
-- [Home](https://yevheniia-finko-site.vercel.app/code.html): who I help, how I work, two ways to start. Ukrainian version: https://yevheniia-finko-site.vercel.app/code.html?lang=ua
-- [Service](https://yevheniia-finko-site.vercel.app/service.html): Profit Leak Audit (3 weeks, a Money Map of where the brand loses money and founder time) and Money on the Table (one process fixed end to end, then a 30-day check). Ukrainian version: https://yevheniia-finko-site.vercel.app/service.html?lang=ua
-- [AI roles](https://yevheniia-finko-site.vercel.app/ai-roles.html): examples of AI roles built around one process and one business outcome: finance, supply and inventory, customer operations, marketing, business operations. Ukrainian version: https://yevheniia-finko-site.vercel.app/ai-roles.html?lang=ua
+- [Home](https://yevheniia-finko-site.vercel.app/code.html): who she helps, how she works, two ways to start. Ukrainian: https://yevheniia-finko-site.vercel.app/ua/code.html
+- [Service](https://yevheniia-finko-site.vercel.app/service.html): Profit Leak Audit (3 weeks, a Money Map of where the brand loses money and founder time) and Money on the Table (one process fixed end to end, then a 30-day check). Ukrainian: https://yevheniia-finko-site.vercel.app/ua/service.html
+- [AI roles](https://yevheniia-finko-site.vercel.app/ai-roles.html): examples of AI roles built around one process and one business outcome. Ukrainian: https://yevheniia-finko-site.vercel.app/ua/ai-roles.html
+
+## Courses (learn to build your own)
+
+- [Courses overview](https://yevheniia-finko-site.vercel.app/courses.html): all courses on one page. Ukrainian: https://yevheniia-finko-site.vercel.app/ua/courses.html
+- [Start: Claude That Knows You](https://claude-system.vercel.app/): free course, about 10 short lessons; you build your own folder where Claude remembers you, your work and your rules. Ukrainian: https://claude-system.vercel.app/?lang=ua
+- [Mastery](https://claude-system.vercel.app/mastery.html): advanced course, a Claude that runs your whole week. A foundation lesson and four modules (all your sources together, go deeper, chains, trust), two calls with the author, two months of personal answers, own pace. English $449 launch price via Gumroad; Ukrainian €299 launch price until 31 January 2027, waiting list. Needs a computer and a paid Claude plan (Pro or Max).
+- [Reels system](https://claude-system.vercel.app/reels-system.html): a ready system that edits reels through Claude: one command, a template in your style, 14 effects. €29 (Ukrainian), $39 on Gumroad (English).
 
 ## Contact
 
 - Book a 30-minute call: https://zcal.co/i/T9T2hWGX
 - LinkedIn: https://www.linkedin.com/in/yevheniiafinko/
-
-## Related
-
-- Free course "Claude That Knows You" (build your own personal system with Claude): https://claude-system.vercel.app/
+- Instagram: https://www.instagram.com/euheniia.finko/
+- Telegram: https://t.me/youraisystem

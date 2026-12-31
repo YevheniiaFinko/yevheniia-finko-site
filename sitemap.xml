@@ -2,20 +2,58 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://yevheniia-finko-site.vercel.app/code.html</loc>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://yevheniia-finko-site.vercel.app/code.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/code.html?lang=ua"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/ua/code.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yevheniia-finko-site.vercel.app/code.html"/>
   </url>
   <url>
+    <loc>https://yevheniia-finko-site.vercel.app/ua/code.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevheniia-finko-site.vercel.app/code.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/ua/code.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevheniia-finko-site.vercel.app/code.html"/>
+  </url>
+  <url>
+    <loc>https://yevheniia-finko-site.vercel.app/courses.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevheniia-finko-site.vercel.app/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/ua/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevheniia-finko-site.vercel.app/courses.html"/>
+  </url>
+  <url>
+    <loc>https://yevheniia-finko-site.vercel.app/ua/courses.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevheniia-finko-site.vercel.app/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/ua/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevheniia-finko-site.vercel.app/courses.html"/>
+  </url>
+  <url>
     <loc>https://yevheniia-finko-site.vercel.app/service.html</loc>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://yevheniia-finko-site.vercel.app/service.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/service.html?lang=ua"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/ua/service.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevheniia-finko-site.vercel.app/service.html"/>
+  </url>
+  <url>
+    <loc>https://yevheniia-finko-site.vercel.app/ua/service.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevheniia-finko-site.vercel.app/service.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/ua/service.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yevheniia-finko-site.vercel.app/service.html"/>
   </url>
   <url>
     <loc>https://yevheniia-finko-site.vercel.app/ai-roles.html</loc>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://yevheniia-finko-site.vercel.app/ai-roles.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/ai-roles.html?lang=ua"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/ua/ai-roles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevheniia-finko-site.vercel.app/ai-roles.html"/>
+  </url>
+  <url>
+    <loc>https://yevheniia-finko-site.vercel.app/ua/ai-roles.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevheniia-finko-site.vercel.app/ai-roles.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/ua/ai-roles.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yevheniia-finko-site.vercel.app/ai-roles.html"/>
   </url>
 </urlset>

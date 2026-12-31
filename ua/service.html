@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="uk"><head>
+<script>if(!/[?&]lang=ua/.test(location.search)){var s=location.search?location.search+"&lang=ua":"?lang=ua";history.replaceState(null,"",location.pathname+s+location.hash)}</script>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Profit Leak Audit і Money on the Table · Євгенія Фінко</title>
+  <meta name="description" content="Profit Leak Audit і Money on the Table: знайти, де бізнес втрачає гроші, і виправити один процес AI-системою, якою керує команда."/>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yevheniia-finko-site.vercel.app/ua/service.html"/>
+  <meta property="og:title" content="Profit Leak Audit і Money on the Table · Євгенія Фінко"/>
+  <meta property="og:description" content="Profit Leak Audit і Money on the Table: знайти, де бізнес втрачає гроші, і виправити один процес AI-системою, якою керує команда."/>
+  <meta property="og:image" content="https://yevheniia-finko-site.vercel.app/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://yevheniia-finko-site.vercel.app/ua/service.html"/>
+<link rel="alternate" hreflang="en" href="https://yevheniia-finko-site.vercel.app/service.html">
+<link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/ua/service.html">
+<link rel="alternate" hreflang="x-default" href="https://yevheniia-finko-site.vercel.app/service.html">
+<meta property="og:site_name" content="Yevheniia Finko">
+<meta property="og:locale" content="uk_UA"/>
+<meta property="og:locale:alternate" content="en_US"/>
+<script defer="" src="/_vercel/insights/script.js"></script>
+<script defer="" src="/track.js"></script>
+<script src="https://cdn.tailwindcss.com/3.4.17?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      fontFamily: { sans: ['Plus Jakarta Sans', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'] },
+      colors: { brand: { bg: '#FAFAFA', alt: '#F4F5F7', muted: '#737373', line: '#E7E8EB', dark: '#111215', accent: '#5B6F95' } },
+      letterSpacing: { headline: '-0.035em' }
+    } } };
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+    body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #FAFAFA; color: #111215; -webkit-font-smoothing: antialiased; }
+  </style>
+
+<style data-purpose="embedded-visuals">
+  .viz { background:#fff; border:1px solid #E2E3E8; border-radius:20px; padding:32px 36px; box-shadow:0 18px 45px rgba(17,18,21,.06); text-align:left; color:#111215; }
+  .viz .viz-top { display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .viz .viz-label { font-family:ui-monospace, 'JetBrains Mono', monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#5B6F95; }
+  .viz .viz-tag { font-size:12px; color:#999; border:1px solid #E7E8EB; border-radius:999px; padding:4px 10px; }
+  .viz h3 { font-size:28px; font-weight:500; letter-spacing:-.03em; margin:10px 0 4px; }
+  .viz .viz-sub { color:#666; font-size:15px; margin:0 0 22px; }
+  .viz .viz-stats { display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid #E7E8EB; border-bottom:1px solid #E7E8EB; margin-bottom:22px; }
+  .viz .viz-stats > div { padding:14px 0; }
+  .viz .viz-stats > div + div { border-left:1px solid #E7E8EB; padding-left:18px; }
+  .viz .viz-k { font-size:12px; color:#999; margin-bottom:6px; }
+  .viz .viz-v { font-size:21px; font-weight:500; letter-spacing:-.02em; }
+  .viz .viz-note { font-size:12px; color:#999; margin-top:4px; }
+  .viz table { width:100%; border-collapse:collapse; font-size:14px; }
+  .viz th { text-align:left; font-weight:500; color:#999; font-size:12px; padding:0 12px 10px 0; border-bottom:1px solid #E7E8EB; }
+  .viz td { padding:13px 12px 13px 0; border-bottom:1px solid #E7E8EB; vertical-align:top; }
+  .viz td.viz-main { font-weight:500; width:34%; }
+  .viz td.viz-main span, .viz td.viz-num span { display:block; font-weight:400; color:#666; font-size:12.5px; margin-top:3px; }
+  .viz td.viz-num { white-space:nowrap; font-weight:500; }
+  .viz .viz-pill { display:inline-block; font-size:12px; border-radius:999px; padding:4px 10px; white-space:nowrap; }
+  .viz .viz-now { background:#111215; color:#fff; } .viz .viz-next { background:#EEF1F6; color:#5B6F95; } .viz .viz-later { background:#F4F5F7; color:#6B7280; } .viz .viz-no { border:1px dashed #C9CCD3; color:#6B7280; }
+  .viz .viz-box { margin-top:20px; padding:15px 17px; background:#F4F5F7; border-radius:12px; font-size:14px; }
+  .viz .viz-box b { font-weight:600; }
+  .viz .viz-rules { margin-top:20px; display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .viz .viz-rule { background:#F4F5F7; border-radius:12px; padding:13px 15px; font-size:14px; }
+  .viz .viz-rule b { display:block; font-weight:600; margin-bottom:3px; }
+  .viz .viz-foot { margin-top:14px; font-size:12px; color:#999; }
+  [data-viz-lang="ua"] { display:none; }
+  html[lang="uk"] [data-viz-lang="ua"] { display:block; }
+  html[lang="uk"] [data-viz-lang="en"] { display:none; }
+  @media (max-width:860px) { .viz .viz-stats { grid-template-columns:1fr 1fr; } .viz .viz-stats > div:nth-child(3) { border-left:none; padding-left:0; } .viz .viz-stats > div:nth-child(n+3) { border-top:1px solid #E7E8EB; } }
+  @media (max-width:640px) {
+    .viz { padding:22px 16px; border-radius:16px; }
+    .viz h3 { font-size:23px; }
+    .viz .viz-stats { grid-template-columns:1fr; }
+    .viz .viz-stats > div + div { border-left:none; padding-left:0; border-top:1px solid #E7E8EB; }
+    .viz th:nth-child(3), .viz td:nth-child(3) { display:none; }
+    .viz td.viz-main { width:auto; }
+    .viz td.viz-num { white-space:normal; }
+    .viz .viz-rules { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body class="bg-[#FAFAFA] text-[#111215] selection:bg-[#111215] selection:text-white">
+  <header class="sticky top-0 z-50 bg-[#FAFAFA]/90 backdrop-blur-md border-b border-[#E7E8EB]/80">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
+      <a id="brand-link" class="text-[17px] font-medium tracking-tight hover:opacity-75 transition-opacity" href="code.html?lang=ua">Yevheniia Finko</a>
+      <nav class="hidden lg:flex items-center gap-6 text-[13px] text-[#666666]" aria-label="Primary navigation"><a href="code.html?lang=ua#method" data-nav-key="method">Як я працюю</a><a href="code.html?lang=ua#ways-to-work" data-nav-key="ways">Як почати</a><a href="code.html?lang=ua#about" data-nav-key="about">Про мене</a><a href="courses.html?lang=ua" data-nav-key="courses">Курси</a></nav>
+      <div class="flex items-center gap-4">
+        <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center w-9 h-9 text-[#111215]" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span class="text-xl leading-none">☰</span></button>
+        <div class="hidden sm:flex items-center gap-6">
+        <div class="text-xs tracking-wider text-[#666666] font-medium"><a id="en-link" class="hover:text-[#111215]" href="/service.html?offer=money-on-the-table">EN</a> / <a id="ua-link" class="hover:text-[#111215] text-[#111215] font-semibold" href="service.html?offer=money-on-the-table&amp;lang=ua">UA</a></div>
+        <a id="header-cta" class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-xs font-medium rounded-md bg-[#111215] text-white hover:bg-neutral-800 transition" href="https://zcal.co/i/T9T2hWGX" target="_blank" rel="noopener">[ Забронювати дзвінок ]</a>
+        </div>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-[#E7E8EB] bg-[#FAFAFA] px-6 py-5"><nav class="flex flex-col gap-4 text-sm text-[#666666]" aria-label="Mobile navigation"><a href="code.html?lang=ua#method" data-nav-key="method">Як я працюю</a><a href="code.html?lang=ua#ways-to-work" data-nav-key="ways">Як почати</a><a href="code.html?lang=ua#about" data-nav-key="about">Про мене</a><a href="courses.html?lang=ua" data-nav-key="courses">Курси</a><div class="flex items-center gap-2 pt-2 border-t border-[#E7E8EB]"><a id="mobile-en-link" href="/service.html?offer=money-on-the-table">EN</a><span>/</span><a id="mobile-ua-link" href="service.html?offer=money-on-the-table&amp;lang=ua">UA</a></div><a href="https://zcal.co/i/T9T2hWGX" target="_blank" rel="noopener" data-nav-key="cta">[ Забронювати дзвінок ]</a></nav></div>
+  </header>
+
+  <main>
+    <section class="pt-20 pb-20 md:pt-28 md:pb-28 px-6 md:px-12 max-w-7xl mx-auto">
+      <a id="back-link" class="inline-flex items-center gap-2 text-sm text-[#666666] hover:text-[#111215] transition-colors mb-12" href="code.html?lang=ua#ways-to-work">← Назад до способів почати</a>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-end">
+        <div class="lg:col-span-8">
+          <h1 id="title" class="text-4xl sm:text-6xl lg:text-7xl font-medium tracking-headline leading-[1.05] mb-7">Money on the Table</h1>
+          <p id="lead" class="text-lg sm:text-xl text-[#666666] leading-relaxed max-w-3xl">Один процес, виправлений від початку до кінця: спроєктований разом із вами, вбудований у реальну роботу команди й перевірений за однією цифрою.</p>
+        </div>
+        <div class="lg:col-span-4 border-t border-[#E7E8EB] pt-6">
+          <div class="text-xs uppercase tracking-wider text-[#999999] mb-3" id="side-label">Строк</div>
+          <p id="side-text" class="text-sm sm:text-base text-[#111215] font-medium leading-relaxed">4-6 тижнів до запуску + перевірка через 30 днів</p>
+          <p id="side-note" class="mt-3 text-sm text-[#666666] leading-relaxed">Фіксована вартість, підтверджуємо на короткому дзвінку.</p>
+          <a id="side-cta" class="inline-flex items-center justify-center mt-5 px-4 py-2.5 rounded-lg bg-[#111215] text-white text-sm font-medium hover:bg-neutral-800 transition" href="https://zcal.co/i/T9T2hWGX" target="_blank" rel="noopener">[ Забронювати дзвінок ]</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-y border-[#E7E8EB] bg-[#F4F5F7] py-20 md:py-28 px-6 md:px-12">
+      <div class="max-w-7xl mx-auto lg:pl-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+        <div class="lg:col-span-4"><span class="text-xs font-mono text-[#5B6F95] tracking-wider uppercase" id="fit-label">Коли це підходить</span><h2 id="fit-title" class="text-3xl sm:text-4xl font-medium tracking-headline mt-5">Ви знаєте, що коштує вам найбільше</h2></div>
+        <div class="lg:col-span-8 pt-5"><p id="fit-text" class="text-lg text-[#666666] leading-relaxed max-w-3xl">Ви знаєте, який процес стримує маржу, гроші або ресурс команди. Ще один огляд не потрібен. Потрібно перебудувати саме цей процес і виміряти результат.</p></div>
+      </div>
+    </section>
+
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+        <div class="lg:col-span-4"><span class="text-xs font-mono text-[#5B6F95] tracking-wider uppercase" id="signals-label">Яку проблему вирішуємо</span><h2 id="signals-title" class="text-3xl sm:text-4xl font-medium tracking-headline mt-5">Один процес стримує бізнес</h2></div>
+        <div class="lg:col-span-8 border-t border-[#E7E8EB]" id="signals"><div class="py-7 border-b border-[#E7E8EB] flex gap-5"><span class="text-xs font-mono text-[#5B6F95] pt-1">01</span><p class="text-base sm:text-lg text-[#666666] leading-relaxed">Виручка зростає, але маржа не зростає разом із нею</p></div><div class="py-7 border-b border-[#E7E8EB] flex gap-5"><span class="text-xs font-mono text-[#5B6F95] pt-1">02</span><p class="text-base sm:text-lg text-[#666666] leading-relaxed">Засновник залишається фінальною точкою для погоджень, винятків і рішень</p></div><div class="py-7 border-b border-[#E7E8EB] flex gap-5"><span class="text-xs font-mono text-[#5B6F95] pt-1">03</span><p class="text-base sm:text-lg text-[#666666] leading-relaxed">Процес працює завдяки сильним людям, але не витримує передачі новій команді</p></div></div>
+      </div>
+    </section>
+
+    <section class="border-y border-[#E7E8EB] bg-[#F4F5F7] py-24 md:py-32 px-6 md:px-12">
+      <div class="max-w-7xl mx-auto lg:pl-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+        <div class="lg:col-span-4"><span class="text-xs font-mono text-[#5B6F95] tracking-wider uppercase" id="steps-label">Як це працює</span><h2 id="steps-title" class="text-3xl sm:text-4xl font-medium tracking-headline mt-5">Три кроки, оплата двома частинами</h2></div>
+        <div class="lg:col-span-8" id="steps"><div class="grid grid-cols-[auto_1fr] gap-x-5 py-7 border-b border-[#DDE0E4]"><span class="text-xs font-mono text-[#5B6F95] pt-1">01</span><div><h3 class="text-lg font-medium tracking-tight mb-2">Тижні 1-2. Проєктуємо рішення</h3><p class="text-base text-[#666666] leading-relaxed">Ви погоджуєте план до того, як щось будується.</p></div></div><div class="grid grid-cols-[auto_1fr] gap-x-5 py-7 border-b border-[#DDE0E4]"><span class="text-xs font-mono text-[#5B6F95] pt-1">02</span><div><h3 class="text-lg font-medium tracking-tight mb-2">Тижні 3-6. Будую й передаю команді</h3><p class="text-base text-[#666666] leading-relaxed">У реальній роботі команди, перевірено на живих випадках.</p></div></div><div class="grid grid-cols-[auto_1fr] gap-x-5 py-7 border-b border-[#DDE0E4]"><span class="text-xs font-mono text-[#5B6F95] pt-1">03</span><div><h3 class="text-lg font-medium tracking-tight mb-2">Через 30 днів. Звіряємо цифру</h3><p class="text-base text-[#666666] leading-relaxed">З тією, яку погодили на старті.</p></div></div></div>
+      </div>
+    </section>
+
+    <!-- BEGIN: MoneyMapExample -->
+    <section class="hidden py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto" id="money-map-example">
+      <div class="max-w-5xl mx-auto">
+        <span class="text-xs font-mono text-[#5B6F95] tracking-wider uppercase" data-viz-lang="en">What you get</span><span class="text-xs font-mono text-[#5B6F95] tracking-wider uppercase" data-viz-lang="ua">Що ви отримуєте</span>
+        <h2 class="text-3xl sm:text-4xl font-medium tracking-headline mt-5 mb-10">Money Map</h2>
+        <div class="viz" data-viz-lang="en"><div class="viz-top"><span class="viz-label">Profit Leak Audit · Money Map</span><span class="viz-tag">Illustrative example</span></div><h3>Where the money goes</h3><p class="viz-sub">Example: skincare brand, €3M revenue a year, team of 18, 60% online and 25 retail partners.</p><div class="viz-stats"><div><div class="viz-k">Recoverable per year</div><div class="viz-v">€130–190K</div><div class="viz-note">about 4–6% of revenue</div></div><div><div class="viz-k">Cash to free up</div><div class="viz-v">€160–200K</div><div class="viz-note">late invoices and slow stock</div></div><div><div class="viz-k">Margin per order</div><div class="viz-v">31% → 33%</div><div class="viz-note">after the first fix</div></div><div><div class="viz-k">Founder time on routine</div><div class="viz-v">6–8 h / week</div><div class="viz-note">approvals and checks</div></div></div><table><thead><tr><th>Leak</th><th>Impact</th><th>Where it shows up</th><th>Priority</th></tr></thead><tbody><tr><td class="viz-main">Promo codes stack with sale prices<span>Two discounts on one order, no rule to block it</span></td><td class="viz-num">€45–60K / year<span>−1.5 to −2 margin points</span></td><td>Margin per order</td><td><span class="viz-pill viz-now">Fix first</span></td></tr><tr><td class="viz-main">Paid channels that do not pay back<span>20–30% of the ad budget, never cut</span></td><td class="viz-num">€60–90K / year</td><td>Marketing spend</td><td><span class="viz-pill viz-next">Next</span></td></tr><tr><td class="viz-main">No prompt for a second order<span>Repeat rate 18%, similar brands reach 25–30%</span></td><td class="viz-num">€80–120K / year<span>revenue not captured</span></td><td>Repeat revenue</td><td><span class="viz-pill viz-next">Next</span></td></tr><tr><td class="viz-main">Retailer invoices chased by hand<span>Nobody owns the follow-up</span></td><td class="viz-num">€90K tied up<span>45+ days overdue</span></td><td>Cash flow</td><td><span class="viz-pill viz-next">Next</span></td></tr><tr><td class="viz-main">Slow movers and expiring stock<span>Expiry checked once a quarter</span></td><td class="viz-num">€70–110K tied up<span>+ €25–40K / year written off</span></td><td>Cash and write-offs</td><td><span class="viz-pill viz-next">Next</span></td></tr><tr><td class="viz-main">Founder approves every refund<span>No written rule for routine cases</span></td><td class="viz-num">6–8 h / week</td><td>Founder time</td><td><span class="viz-pill viz-later">Later</span></td></tr><tr><td class="viz-main">Monthly report rebuilt by hand<span>A simple template is enough</span></td><td class="viz-num">3 h / month</td><td>Team time</td><td><span class="viz-pill viz-no">Don't automate</span></td></tr></tbody></table><div class="viz-box"><b>Fix first:</b> promo stacking. One rule change brings back €45–60K a year and lifts margin per order from 31% to 33%. Visible in 30 days.</div><div class="viz-foot">These are rough figures for a €3M brand. For a €1M brand, they would be about a third of this.</div></div>
+        <div class="viz" data-viz-lang="ua"><div class="viz-top"><span class="viz-label">Profit Leak Audit · Money Map</span><span class="viz-tag">Ілюстративний приклад</span></div><h3>Куди йдуть гроші</h3><p class="viz-sub">Приклад: бренд догляду за шкірою, виручка €3M на рік, команда 18 людей, 60% продажів онлайн і 25 рітейл-партнерів.</p><div class="viz-stats"><div><div class="viz-k">Можна повернути за рік</div><div class="viz-v">€130–190K</div><div class="viz-note">близько 4–6% виручки</div></div><div><div class="viz-k">Можна звільнити готівки</div><div class="viz-v">€160–200K</div><div class="viz-note">прострочені рахунки й повільний склад</div></div><div><div class="viz-k">Маржа із замовлення</div><div class="viz-v">31% → 33%</div><div class="viz-note">після першого виправлення</div></div><div><div class="viz-k">Час засновника на рутину</div><div class="viz-v">6–8 год / тижд</div><div class="viz-note">погодження й перевірки</div></div></div><table><thead><tr><th>Втрата</th><th>Ефект</th><th>Де це видно</th><th>Пріоритет</th></tr></thead><tbody><tr><td class="viz-main">Промокоди сумуються з розпродажем<span>Дві знижки на одне замовлення, немає правила, яке це блокує</span></td><td class="viz-num">€45–60K / рік<span>−1,5…−2 п.п. маржі</span></td><td>Маржа із замовлення</td><td><span class="viz-pill viz-now">Виправити першим</span></td></tr><tr><td class="viz-main">Платні канали, які не окуплюються<span>20–30% рекламного бюджету, який ніхто не скорочує</span></td><td class="viz-num">€60–90K / рік</td><td>Маркетингові витрати</td><td><span class="viz-pill viz-next">Далі</span></td></tr><tr><td class="viz-main">Немає нагадування про повторне замовлення<span>Повторні покупки 18%, у схожих брендів 25–30%</span></td><td class="viz-num">€80–120K / рік<span>недоотримана виручка</span></td><td>Повторні продажі</td><td><span class="viz-pill viz-next">Далі</span></td></tr><tr><td class="viz-main">Рахунки рітейлерам нагадують вручну<span>Ніхто не відповідає за нагадування</span></td><td class="viz-num">€90K заморожено<span>прострочка 45+ днів</span></td><td>Грошовий потік</td><td><span class="viz-pill viz-next">Далі</span></td></tr><tr><td class="viz-main">Повільні позиції й товар із терміном, що спливає<span>Терміни перевіряють раз на квартал</span></td><td class="viz-num">€70–110K заморожено<span>+ €25–40K / рік списань</span></td><td>Готівка й списання</td><td><span class="viz-pill viz-next">Далі</span></td></tr><tr><td class="viz-main">Засновниця погоджує кожне повернення<span>Немає прописаного правила для рутинних випадків</span></td><td class="viz-num">6–8 год / тижд</td><td>Час засновника</td><td><span class="viz-pill viz-later">Пізніше</span></td></tr><tr><td class="viz-main">Місячний звіт збирають вручну<span>Достатньо простого шаблону</span></td><td class="viz-num">3 год / міс</td><td>Час команди</td><td><span class="viz-pill viz-no">Не автоматизувати</span></td></tr></tbody></table><div class="viz-box"><b>Виправити першим:</b> сумування промокодів. Одна зміна правила повертає €45–60K на рік і піднімає маржу із замовлення з 31% до 33%. Результат видно за 30 днів.</div><div class="viz-foot">Це приблизні цифри для бренду на €3M. Для бренду на €1M вони будуть утричі менші.</div></div>
+      </div>
+    </section>
+    <!-- END: MoneyMapExample -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+        <div class="lg:col-span-4"><span class="text-xs font-mono text-[#5B6F95] tracking-wider uppercase" id="includes-label">Що входить</span><h2 id="includes-title" class="text-3xl sm:text-4xl font-medium tracking-headline mt-5">Одна система, яка працює без вас</h2></div>
+        <div class="lg:col-span-8 border-t border-[#E7E8EB]" id="deliverables"><div class="py-7 border-b border-[#E7E8EB] flex gap-5"><span class="text-xs font-mono text-[#5B6F95] pt-1">01</span><p class="text-base sm:text-lg text-[#666666] leading-relaxed">Один процес, який більше не залежить від ручного контролю засновника</p></div><div class="py-7 border-b border-[#E7E8EB] flex gap-5"><span class="text-xs font-mono text-[#5B6F95] pt-1">02</span><p class="text-base sm:text-lg text-[#666666] leading-relaxed">Одна головна метрика, за якою видно результат</p></div><div class="py-7 border-b border-[#E7E8EB] flex gap-5"><span class="text-xs font-mono text-[#5B6F95] pt-1">03</span><p class="text-base sm:text-lg text-[#666666] leading-relaxed">Робоча система, передана команді та перевірена через 30 днів</p></div></div>
+      </div>
+    </section>
+
+    <section class="pb-24 md:pb-32 px-6 md:px-12 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 border-t border-[#E7E8EB] pt-16">
+        <div class="lg:col-span-4"><span class="text-xs font-mono text-[#5B6F95] tracking-wider uppercase" id="boundaries-label">Що це і чого тут немає</span><h2 id="boundaries-title" class="text-3xl sm:text-4xl font-medium tracking-headline mt-5">Один процес. Один результат</h2></div>
+        <div class="lg:col-span-8">
+          <div id="boundaries"><div class="py-7 border-b border-[#E7E8EB] flex gap-5"><span class="text-xs font-mono text-[#5B6F95] pt-1">01</span><p class="text-base sm:text-lg text-[#666666] leading-relaxed">Не перебудовуємо весь бізнес за один проєкт</p></div><div class="py-7 border-b border-[#E7E8EB] flex gap-5"><span class="text-xs font-mono text-[#5B6F95] pt-1">02</span><p class="text-base sm:text-lg text-[#666666] leading-relaxed">Не додаємо черговий шар інструментів без чіткої відповідальності</p></div><div class="py-7 border-b border-[#E7E8EB] flex gap-5"><span class="text-xs font-mono text-[#5B6F95] pt-1">03</span><p class="text-base sm:text-lg text-[#666666] leading-relaxed">Не автоматизуємо процес, поки не визначені його правила й метрика</p></div></div>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 md:py-32 px-6 md:px-12 bg-[#111215] text-white">
+      <div class="max-w-4xl mx-auto text-center">
+        <span class="text-xs font-mono text-[#B8C4DA] tracking-wider uppercase" id="cta-label">Почніть тут</span>
+        <h2 id="cta-title" class="text-3xl sm:text-5xl font-medium tracking-headline leading-[1.12] mt-5 mb-7">Принесіть процес, який коштує найбільше</h2>
+        <p id="cta-text" class="text-base sm:text-lg text-neutral-300 leading-relaxed max-w-2xl mx-auto mb-10">Принесіть процес, який хочете покращити, або проблему, яку хочете зрозуміти, і ми визначимо, чи підходить вам Money on the Table.</p>
+        <a id="cta-link" class="inline-flex items-center justify-center px-7 py-3.5 rounded-lg bg-white text-[#111215] text-sm font-medium hover:bg-neutral-200 transition" href="https://zcal.co/i/T9T2hWGX" target="_blank" rel="noopener">[ Забронювати 30-хвилинний дзвінок ]</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-[#E7E8EB] py-12 px-6 md:px-12"><div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between gap-4 text-xs text-[#737373]"><span id="footer-line">Yevheniia Finko · Засновниця, операторка та стратегиня AI-систем</span><span>© 2026 Yevheniia Finko</span></div></footer>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    // Old links keep working: the Diagnostic became the Profit Leak Audit, the Blueprint became the design phase of Money on the Table.
+    const aliases = { 'ai-opportunity-session': 'profit-leak-audit', 'operational-leak-map': 'money-on-the-table' };
+    const requested = params.get('offer') || 'money-on-the-table';
+    const offer = aliases[requested] || requested;
+    const ua = (params.get('lang') || '').toLowerCase() === 'ua';
+
+    const navLabels = ua
+      ? { method: 'Як я працюю', ways: 'Як почати', about: 'Про мене', courses: 'Курси', cta: '[ Забронювати дзвінок ]' }
+      : { method: 'How I work', ways: 'Ways to start', about: 'About', courses: 'Courses', cta: '[ Book a call ]' };
+    const navTargets = { method: '#method', ways: '#ways-to-work', about: '#about' };
+    document.querySelectorAll('[data-nav-key]').forEach(link => {
+      const key = link.dataset.navKey;
+      if (navLabels[key]) link.textContent = navLabels[key];
+      if (navTargets[key]) link.href = ua ? `code.html?lang=ua${navTargets[key]}` : `code.html${navTargets[key]}`;
+    if (key === 'courses') link.href = ua ? 'courses.html?lang=ua' : 'courses.html';
+    });
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    if (mobileMenu && mobileMenuBtn) mobileMenuBtn.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('hidden') === false;
+      mobileMenuBtn.setAttribute('aria-expanded', String(open));
+    });
+
+    const offers = {
+      'profit-leak-audit': {
+        en: {
+          title: 'Profit Leak Audit',
+          lead: "For founders who can feel money and time leaking, but can't yet say where, or what to fix first.",
+          sideLabel: 'Timeline', sideText: '3 weeks',
+          fitLabel: 'When it is right', fitTitle: 'You see the symptoms. You need the priority',
+          fitText: "Margin, cash, stock or the team's routine are costing more than they should, but it is not clear which part to fix first. You need a ranked answer before you spend money on tools or builds.",
+          signalsLabel: 'What this is solving', signalsTitle: 'Money is leaking in more than one place',
+          signals: ['Sales are growing, but profit per order is not growing with them', 'The cash number changes depending on who sends it', 'Stock, write-offs or retailer payments are tracked by hand, if at all', 'The founder sets priorities alone because there is no shared picture'],
+          stepsLabel: 'How it works', stepsTitle: 'Three weeks to a clear priority',
+          steps: [
+            ['Week 1. We look at how the brand runs', "You show me sales, stock, finance and the team's routine on your screen."],
+            ['Week 2. We find and price the leaks', 'Each one gets a rough cost, as a range.'],
+            ['Week 3. We set priorities', 'You get the Money Map: what to fix first, what can wait and what not to automate.']
+          ],
+          includesLabel: 'What you receive', includesTitle: 'Your Money Map',
+          items: ['A map of 4–7 processes or areas and where they leak money or founder time', 'A rough cost for each leak, as a range', 'A ranked list: fix now, fix later, do not automate', 'A short brief for the first priority, ready for Money on the Table'],
+          boundariesLabel: 'What this is and is not', boundariesTitle: 'A clear map, not a build',
+          boundaries: ['This is an audit and prioritisation, not an implementation project', 'No access to your systems is needed to start: you show, I map', 'The costs are estimates, given as ranges, to help you decide. They are not a promise of savings'],
+          transition: 'Move to Money on the Table within 30 days and the audit costs you nothing.',
+          ctaLabel: 'Start here', ctaTitle: 'Find out where the money goes',
+          ctaText: "Book a 30-minute call. We'll see whether the audit is the right starting point for your business."
+        },
+        ua: {
+          title: 'Profit Leak Audit',
+          lead: 'Для засновників, які відчувають, що втрачають гроші й час, але ще не можуть сказати, де саме і що виправляти першим.',
+          sideLabel: 'Строк', sideText: '3 тижні',
+          fitLabel: 'Коли це підходить', fitTitle: 'Симптоми видно. Потрібен пріоритет',
+          fitText: 'Маржа, гроші, склад або рутина команди коштують більше, ніж мали б, але незрозуміло, що виправляти першим. Потрібна відповідь за пріоритетами до того, як витрачати гроші на інструменти чи побудову.',
+          signalsLabel: 'Яку проблему вирішуємо', signalsTitle: 'Гроші втрачаються більше ніж в одному місці',
+          signals: ['Продажі зростають, але прибуток з кожного замовлення не зростає разом із ними', 'Цифра по грошах змінюється залежно від того, хто її надсилає', 'Залишки, списання чи оплати рітейлерів відстежуються вручну або не відстежуються взагалі', 'Засновник сам визначає пріоритети, бо немає спільної картини'],
+          stepsLabel: 'Як це працює', stepsTitle: 'Три тижні до чіткого пріоритету',
+          steps: [
+            ['Тиждень 1. Дивимося, як працює бренд', 'Ви показуєте на екрані продажі, склад, фінанси й рутину команди.'],
+            ['Тиждень 2. Знаходимо й оцінюємо втрати', 'Кожна втрата отримує приблизну вартість, діапазоном.'],
+            ['Тиждень 3. Розставляємо пріоритети', 'Ви отримуєте Money Map: що виправляти першим, що почекає і що не автоматизувати.']
+          ],
+          includesLabel: 'Що ви отримуєте', includesTitle: 'Ваша Money Map',
+          items: ['Мапу 4–7 процесів або напрямів і того, де вони втрачають гроші чи час засновника', 'Приблизну вартість кожної втрати, діапазоном', 'Список пріоритетів: виправити зараз, пізніше, не автоматизувати', 'Короткий бриф для першого пріоритету, готовий до Money on the Table'],
+          boundariesLabel: 'Що це і чого тут немає', boundariesTitle: 'Чітка мапа, а не побудова',
+          boundaries: ['Це аудит і пріоритизація, а не проєкт з упровадження', 'Для старту не потрібен доступ до ваших систем: ви показуєте, я складаю мапу', 'Вартість втрат це оцінка діапазоном, щоб допомогти ухвалити рішення. Це не обіцянка економії'],
+          transition: 'Перейдете до Money on the Table протягом 30 днів, і аудит вам нічого не коштуватиме.',
+          ctaLabel: 'Почніть тут', ctaTitle: 'Дізнайтеся, куди йдуть гроші',
+          ctaText: 'Забронюйте 30-хвилинний дзвінок. Разом визначимо, чи аудит є правильною точкою старту для вашого бізнесу.'
+        }
+      },
+      'money-on-the-table': {
+        en: {
+          title: 'Money on the Table',
+          lead: "One process, fixed end to end: designed with you, built into your team's real work and checked against one number.",
+          sideLabel: 'Timeline', sideText: '4-6 weeks to launch + 30-day check',
+          fitLabel: 'When it is right', fitTitle: "You know what's costing you the most",
+          fitText: "You know which process is limiting margin, cash or team capacity. You don't need another review. You need that one process rebuilt and measured.",
+          signalsLabel: 'What this is solving', signalsTitle: 'One process is holding the business back',
+          signals: ['Revenue is growing, but margin is not growing with it', 'The founder remains the final approval point for exceptions and decisions', 'The process works because of strong people, but does not survive handover to a new team'],
+          stepsLabel: 'How it works', stepsTitle: 'Three steps, paid in two parts',
+          steps: [
+            ['Weeks 1-2. We design the fix', 'You approve the plan before anything is built.'],
+            ['Weeks 3-6. I build it and hand it over', "Built into your team's real work and tested on live cases."],
+            ['30 days later. We check the number', 'Against the one we agreed at the start.']
+          ],
+          includesLabel: 'What is included', includesTitle: 'One system that runs without you',
+          items: ['One process that no longer depends on manual founder control', 'One primary measure that makes the outcome visible', 'A working system handed over to the team and reviewed after 30 days'],
+          boundariesLabel: 'What this is and is not', boundariesTitle: 'One process. One outcome',
+          boundaries: ['We do not rebuild the entire business in one project', 'We do not add another layer of tools without clear ownership', 'We do not automate a process before its rules and measure are defined'],
+          transition: '',
+          ctaLabel: 'Start here', ctaTitle: 'Bring the process costing the most',
+          ctaText: 'Bring the process you want to improve, or the problem you want to understand, and we will decide whether Money on the Table is the right fit.'
+        },
+        ua: {
+          title: 'Money on the Table',
+          lead: 'Один процес, виправлений від початку до кінця: спроєктований разом із вами, вбудований у реальну роботу команди й перевірений за однією цифрою.',
+          sideLabel: 'Строк', sideText: '4-6 тижнів до запуску + перевірка через 30 днів',
+          fitLabel: 'Коли це підходить', fitTitle: 'Ви знаєте, що коштує вам найбільше',
+          fitText: 'Ви знаєте, який процес стримує маржу, гроші або ресурс команди. Ще один огляд не потрібен. Потрібно перебудувати саме цей процес і виміряти результат.',
+          signalsLabel: 'Яку проблему вирішуємо', signalsTitle: 'Один процес стримує бізнес',
+          signals: ['Виручка зростає, але маржа не зростає разом із нею', 'Засновник залишається фінальною точкою для погоджень, винятків і рішень', 'Процес працює завдяки сильним людям, але не витримує передачі новій команді'],
+          stepsLabel: 'Як це працює', stepsTitle: 'Три кроки, оплата двома частинами',
+          steps: [
+            ['Тижні 1-2. Проєктуємо рішення', 'Ви погоджуєте план до того, як щось будується.'],
+            ['Тижні 3-6. Будую й передаю команді', 'У реальній роботі команди, перевірено на живих випадках.'],
+            ['Через 30 днів. Звіряємо цифру', 'З тією, яку погодили на старті.']
+          ],
+          includesLabel: 'Що входить', includesTitle: 'Одна система, яка працює без вас',
+          items: ['Один процес, який більше не залежить від ручного контролю засновника', 'Одна головна метрика, за якою видно результат', 'Робоча система, передана команді та перевірена через 30 днів'],
+          boundariesLabel: 'Що це і чого тут немає', boundariesTitle: 'Один процес. Один результат',
+          boundaries: ['Не перебудовуємо весь бізнес за один проєкт', 'Не додаємо черговий шар інструментів без чіткої відповідальності', 'Не автоматизуємо процес, поки не визначені його правила й метрика'],
+          transition: '',
+          ctaLabel: 'Почніть тут', ctaTitle: 'Принесіть процес, який коштує найбільше',
+          ctaText: 'Принесіть процес, який хочете покращити, або проблему, яку хочете зрозуміти, і ми визначимо, чи підходить вам Money on the Table.'
+        }
+      }
+    };
+
+    const copy = (offers[offer] || offers['money-on-the-table'])[ua ? 'ua' : 'en'];
+    const ui = ua
+      ? { back: '← Назад до способів почати', sideNote: 'Фіксована вартість, підтверджуємо на короткому дзвінку.', sideCta: '[ Забронювати дзвінок ]', cta: '[ Забронювати 30-хвилинний дзвінок ]', footer: 'Yevheniia Finko · Засновниця, операторка та стратегиня AI-систем' }
+      : { back: '← Back to ways to start', sideNote: 'Fixed fee, confirmed on a short call.', sideCta: '[ Book a call ]', cta: '[ Book a 30-minute call ]', footer: 'Yevheniia Finko · Founder, operator and AI systems strategist' };
+
+    document.documentElement.lang = ua ? 'uk' : 'en';
+    document.title = `Yevheniia Finko | ${copy.title}`;
+    const home = ua ? 'code.html?lang=ua' : 'code.html';
+    const currentOffer = offers[offer] ? offer : 'money-on-the-table';
+    document.getElementById('brand-link').href = home;
+    document.getElementById('back-link').href = `${home}#ways-to-work`;
+    document.getElementById('back-link').textContent = ui.back;
+    document.getElementById('side-note').textContent = ui.sideNote;
+    document.getElementById('side-cta').textContent = ui.sideCta;
+    document.getElementById('header-cta').textContent = navLabels.cta;
+    document.getElementById('cta-link').textContent = ui.cta;
+    document.getElementById('footer-line').textContent = ui.footer;
+    if (currentOffer === 'profit-leak-audit') document.getElementById('money-map-example').classList.remove('hidden');
+    const transitionNote = document.getElementById('transition-note');
+    transitionNote.textContent = copy.transition;
+    if (!copy.transition) transitionNote.remove();
+
+    ['en-link', 'mobile-en-link'].forEach(id => { const el = document.getElementById(id); if (el) el.href = `service.html?offer=${currentOffer}`; });
+    ['ua-link', 'mobile-ua-link'].forEach(id => { const el = document.getElementById(id); if (el) el.href = `service.html?offer=${currentOffer}&lang=ua`; });
+    document.getElementById('en-link').classList.toggle('text-[#111215]', !ua);
+    document.getElementById('en-link').classList.toggle('font-semibold', !ua);
+    document.getElementById('ua-link').classList.toggle('text-[#111215]', ua);
+    document.getElementById('ua-link').classList.toggle('font-semibold', ua);
+
+    // Voice rule: no em dashes in visible copy. Short dashes in ranges (4–7) stay.
+    const presentationText = value => String(value).replace(/\s*—\s*/g, ', ');
+    ['title', 'lead', 'sideLabel', 'sideText', 'fitLabel', 'fitTitle', 'fitText', 'signalsLabel', 'signalsTitle', 'stepsLabel', 'stepsTitle', 'includesLabel', 'includesTitle', 'boundariesLabel', 'boundariesTitle', 'ctaLabel', 'ctaTitle', 'ctaText']
+      .forEach(key => document.getElementById(key.replace(/[A-Z]/g, letter => `-${letter.toLowerCase()}`)).textContent = presentationText(copy[key]));
+
+    const addTextRow = (target, item, index) => {
+      const row = document.createElement('div');
+      row.className = 'py-7 border-b border-[#E7E8EB] flex gap-5';
+      const number = document.createElement('span');
+      number.className = 'text-xs font-mono text-[#5B6F95] pt-1';
+      number.textContent = `0${index + 1}`;
+      const text = document.createElement('p');
+      text.className = 'text-base sm:text-lg text-[#666666] leading-relaxed';
+      text.textContent = presentationText(item);
+      row.append(number, text);
+      target.append(row);
+    };
+    copy.signals.forEach((item, index) => addTextRow(document.getElementById('signals'), item, index));
+    copy.items.forEach((item, index) => addTextRow(document.getElementById('deliverables'), item, index));
+    copy.boundaries.forEach((item, index) => addTextRow(document.getElementById('boundaries'), item, index));
+    const steps = document.getElementById('steps');
+    copy.steps.forEach((step, index) => {
+      const row = document.createElement('div');
+      row.className = 'grid grid-cols-[auto_1fr] gap-x-5 py-7 border-b border-[#DDE0E4]';
+      const number = document.createElement('span');
+      number.className = 'text-xs font-mono text-[#5B6F95] pt-1';
+      number.textContent = `0${index + 1}`;
+      const content = document.createElement('div');
+      const heading = document.createElement('h3');
+      heading.className = 'text-lg font-medium tracking-tight mb-2';
+      heading.textContent = presentationText(step[0]);
+      const body = document.createElement('p');
+      body.className = 'text-base text-[#666666] leading-relaxed';
+      body.textContent = presentationText(step[1]);
+      content.append(heading, body);
+      row.append(number, content);
+      steps.append(row);
+    });
+  </script>
+
+
+</body></html>

@@ -1,16 +1,104 @@
 {
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ua"
+        }
+      ],
+      "destination": "/ua/code.html",
+      "permanent": true
+    },
+    {
+      "source": "/code.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ua"
+        }
+      ],
+      "destination": "/ua/code.html",
+      "permanent": true
+    },
+    {
+      "source": "/service.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ua"
+        }
+      ],
+      "destination": "/ua/service.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-roles.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ua"
+        }
+      ],
+      "destination": "/ua/ai-roles.html",
+      "permanent": true
+    },
+    {
+      "source": "/courses.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ua"
+        }
+      ],
+      "destination": "/ua/courses.html",
+      "permanent": true
+    }
+  ],
   "rewrites": [
-    { "source": "/", "destination": "/code.html" }
+    {
+      "source": "/",
+      "destination": "/code.html"
+    },
+    {
+      "source": "/ua",
+      "destination": "/ua/code.html"
+    },
+    {
+      "source": "/ua/",
+      "destination": "/ua/code.html"
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=()" }
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        }
       ]
     }
   ]
