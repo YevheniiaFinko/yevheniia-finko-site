@@ -12,7 +12,7 @@
   <meta property="og:image" content="https://yevheniia-finko-site.vercel.app/og-image.jpg" />
   <link rel="canonical" href="https://yevheniia-finko-site.vercel.app/ai-roles.html"/>
 <link rel="alternate" hreflang="en" href="https://yevheniia-finko-site.vercel.app/ai-roles.html"/>
-<link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/ai-roles.html?lang=ua"/>
+<link rel="alternate" hreflang="uk" href="https://yevheniia-finko-site.vercel.app/ua/ai-roles.html"/>
 <link rel="alternate" hreflang="x-default" href="https://yevheniia-finko-site.vercel.app/ai-roles.html"/>
 <meta property="og:site_name" content="Yevheniia Finko"/>
 <meta property="og:locale" content="en_US"/>
@@ -26,13 +26,13 @@
 <header class="sticky top-0 z-50 bg-[#FAFAFA]/90 backdrop-blur-md border-b border-[#E7E8EB]">
   <div class="max-w-7xl mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
     <a id="brand-link" class="text-[17px] font-medium" href="code.html">Yevheniia Finko</a>
-    <nav class="hidden lg:flex items-center gap-6 text-[13px] text-[#666666]" aria-label="Primary navigation"><a href="code.html#method" data-nav-key="method">How I work</a><a href="code.html#ways-to-work" data-nav-key="ways">Ways to start</a><a href="code.html#about" data-nav-key="about">About</a></nav>
+    <nav class="hidden lg:flex items-center gap-6 text-[13px] text-[#666666]" aria-label="Primary navigation"><a href="code.html#method" data-nav-key="method">How I work</a><a href="code.html#ways-to-work" data-nav-key="ways">Ways to start</a><a href="code.html#about" data-nav-key="about">About</a><a href="courses.html" data-nav-key="courses">Courses</a></nav>
     <div class="flex items-center gap-4">
       <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center w-9 h-9 text-[#111215]" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span class="text-xl leading-none">☰</span></button>
       <div class="hidden sm:flex items-center gap-6 text-xs tracking-wider text-[#666666]"><span><a href="ai-roles.html">EN</a> / <a href="ai-roles.html?lang=ua">UA</a></span><a class="hidden sm:inline-flex px-4 py-2 rounded-md bg-[#111215] text-white" href="https://zcal.co/i/T9T2hWGX" target="_blank" rel="noopener" data-nav-key="cta">[ Book a call ]</a></div>
     </div>
   </div>
-  <div id="mobile-menu" class="hidden lg:hidden border-t border-[#E7E8EB] bg-[#FAFAFA] px-6 py-5"><nav class="flex flex-col gap-4 text-sm text-[#666666]" aria-label="Mobile navigation"><a href="code.html#method" data-nav-key="method">How I work</a><a href="code.html#ways-to-work" data-nav-key="ways">Ways to start</a><a href="code.html#about" data-nav-key="about">About</a><div class="flex items-center gap-2 pt-2 border-t border-[#E7E8EB]"><a href="ai-roles.html">EN</a><span>/</span><a href="ai-roles.html?lang=ua">UA</a></div><a href="https://zcal.co/i/T9T2hWGX" target="_blank" rel="noopener" data-nav-key="cta">[ Book a call ]</a></nav></div>
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-[#E7E8EB] bg-[#FAFAFA] px-6 py-5"><nav class="flex flex-col gap-4 text-sm text-[#666666]" aria-label="Mobile navigation"><a href="code.html#method" data-nav-key="method">How I work</a><a href="code.html#ways-to-work" data-nav-key="ways">Ways to start</a><a href="code.html#about" data-nav-key="about">About</a><a href="courses.html" data-nav-key="courses">Courses</a><div class="flex items-center gap-2 pt-2 border-t border-[#E7E8EB]"><a href="ai-roles.html">EN</a><span>/</span><a href="ai-roles.html?lang=ua">UA</a></div><a href="https://zcal.co/i/T9T2hWGX" target="_blank" rel="noopener" data-nav-key="cta">[ Book a call ]</a></nav></div>
 </header>
 <main>
   <section class="pt-20 pb-24 md:pt-32 md:pb-32 px-6 md:px-12 max-w-7xl mx-auto">
@@ -120,13 +120,14 @@
     </article>`).join('');
 
   const navLabels = ua
-    ? { method: 'Як я працюю', ways: 'Як почати', about: 'Про мене', cta: '[ Забронювати дзвінок ]' }
-    : { method: 'How I work', ways: 'Ways to start', about: 'About', cta: '[ Book a call ]' };
+    ? { method: 'Як я працюю', ways: 'Як почати', about: 'Про мене', courses: 'Курси', cta: '[ Забронювати дзвінок ]' }
+    : { method: 'How I work', ways: 'Ways to start', about: 'About', courses: 'Courses', cta: '[ Book a call ]' };
   const navTargets = { method: '#method', ways: '#ways-to-work', about: '#about' };
   document.querySelectorAll('[data-nav-key]').forEach(link => {
     const key = link.dataset.navKey;
     if (navLabels[key]) link.textContent = navLabels[key];
     if (navTargets[key]) link.href = ua ? `code.html?lang=ua${navTargets[key]}` : `code.html${navTargets[key]}`;
+    if (key === 'courses') link.href = ua ? 'courses.html?lang=ua' : 'courses.html';
   });
   const home = ua ? 'code.html?lang=ua' : 'code.html';
   document.getElementById('brand-link').href = home;
